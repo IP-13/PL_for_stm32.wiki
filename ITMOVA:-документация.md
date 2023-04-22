@@ -6,28 +6,23 @@
     A (12 / 3 * 23 + 23) : float;
     ```
     
-3. 
+3. Объявление функций осуществляется по следующему шаблону:
 
-```cpp
-UPPERCASE_VAR_NAME VALUE ! TYPE_lower_case
-A (12 / 3 * 23 + 23) ! float
-```
+    ```cpp
+    ! func_name_in_lowercase (PARAM_NAME_IN_UPPERCASE : TYPE, ...)
+    START
+    <code>
+    return VAR_NAME;
+    FINISH
 
-```cpp
-! func_name_in_lowercase (PARAM_NAME_IN_UPPERCASE : TYPE, ...)
-START
-<code>
-return VAR_NAME;
-FINISH
+    Пример:
+    ! sum (a: float, b: float)
+    START
+    a = a + b;
+    FINISH
+    ```
 
-Пример:
-! sum (a: float, b: float)
-START
-a = a + b;
-FINISH
-```
-
-1. Цикл for осуществляется по следующему шаблону:
+4. Цикл for осуществляется по следующему шаблону:
     
     ```cpp
     from LOWER_BOARDER to UPPER_BOARDER with STEP:
@@ -42,7 +37,7 @@ FINISH
     
     ```
     
-2. Условный оператор осуществляется по следующему шаблону:
+5. Условный оператор осуществляется по следующему шаблону:
     
     ```cpp
     if bool_var:
@@ -71,19 +66,28 @@ FINISH
     F2 = F2 - F1;
     FINISH
     ```
+
+6. Вызов функций осуществялется по следующему шаблону:
+    ```cpp
+    CALL func_name_in_lowercase (PARAM_NAME_IN_UPPERCASE, ...);
     
-3. asdf
-4. ITMOVA-CORE. Стандартная библиотека языка ITMOVA. Содержит следующие функции:
-    1. print - вывод содержимого функции.
-    2. min, max, abs - для float.
-    3. concat, substr, like, length - для string.
-    4. and, or, not - для bool.
-    5. less, greater, equal - для всех типов
-    6. sin, cos, log, random.
+    Пример:
+    CALL print(A);
+
+    Еще пример (с выражением):
+    CALL print("this is string");
+    ```
+
+// перенести на отдельную страницу
+5. ITMOVA-CORE. Стандартная библиотека языка ITMOVA. Содержит следующие функции:
+    a. print - вывод содержимого функции. // добавить println
+    b. min, max, abs - для float.
+    c. concat, substr, like, length - для string.
+    d. and, or, not - для bool.
+    e. less, greater, equal - для всех типов
+    f. sin, cos, log, random.
     
     ```cpp
     1. 
     2.
     ```
-    
-5.
